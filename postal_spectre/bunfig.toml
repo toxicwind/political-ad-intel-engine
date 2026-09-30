@@ -1,0 +1,18 @@
+# Bun Configuration for @sovereign/postal-spectre
+# Target: Bun 1.4.2
+
+[test]
+root = "tests"
+pattern = "*.test.mjs"
+coverage = true
+
+[install]
+production = false
+exact = false
+save = true
+
+[install.cache]
+dir = "~/.bun/install/cache"
+
+[run]
+silent = false

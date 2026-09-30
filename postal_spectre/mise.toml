@@ -1,0 +1,26 @@
+# Mise Tool & Task Configuration
+# Target: Bun 1.4.2 & Node 22
+
+[tools]
+bun = "1.4.2"
+node = "22"
+
+[tasks.test]
+description = "Run test suite via Node test runner"
+run = "node --test tests/*.test.mjs"
+
+[tasks."test:bun"]
+description = "Run test suite natively via Bun test runner"
+run = "bun test"
+
+[tasks.lint]
+description = "Lint source files using Biome"
+run = "npx @biomejs/biome check src tests"
+
+[tasks.format]
+description = "Format source files using Biome"
+run = "npx @biomejs/biome format --write src tests"
+
+[tasks.build]
+description = "Typecheck and build package declarations"
+run = "npx tsc"
